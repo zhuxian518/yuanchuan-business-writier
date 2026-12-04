@@ -5,6 +5,8 @@
 [![Platform](https://img.shields.io/badge/Markdown-Skill-3B6D11)](SKILL.md)
 [![License](https://img.shields.io/badge/license-未提供-lightgrey)](#license)
 
+[English](README_en.md) · 中文
+
 [核心功能](#核心功能) · [生成级别](#生成级别) · [工作流程](#完整工作流程) · [使用示例](#使用示例) · [核心知识库](#核心知识库) · [适用场景](#适用场景)
 
 > 本仓库是 Markdown Skill、模块和参考资料集合，没有独立生成器、后台任务、包管理依赖或命令行入口。运行前提与交付边界见[安装、依赖与当前交付边界](#安装依赖与当前交付边界)。
